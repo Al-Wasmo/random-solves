@@ -1,0 +1,70 @@
+[*] '/home/t4k1/Desktop/random-solves/Shelltori/shelltori'
+    Arch:       amd64-64-little
+    RELRO:      Full RELRO
+    Stack:      No canary found
+    NX:         NX enabled
+    PIE:        PIE enabled
+    SHSTK:      Enabled
+    IBT:        Enabled
+    Stripped:   No
+b'\x00\x00\x00'
+   0:   00 00                   add    BYTE PTR [rax], al
+        ...
+b'\x00\x00\x01'
+   0:   00 00                   add    BYTE PTR [rax], al
+   2:   01                      .byte 0x1
+b'\x00\x00\x02'
+   0:   00 00                   add    BYTE PTR [rax], al
+   2:   02                      .byte 0x2
+b'\x00\x00\x03'
+   0:   00 00                   add    BYTE PTR [rax], al
+   2:   03                      .byte 0x3
+b'\x00\x00\x04'
+   0:   00 00                   add    BYTE PTR [rax], al
+   2:   04                      .byte 0x4
+b'\x00\x00\x05'
+   0:   00 00                   add    BYTE PTR [rax], al
+   2:   05                      .byte 0x5
+b'\x00\x00\x06'
+   0:   00 00                   add    BYTE PTR [rax], al
+   2:   06                      (bad)
+b'\x00\x00\x07'
+   0:   00 00                   add    BYTE PTR [rax], al
+   2:   07                      (bad)
+b'\x00\x00\x08'
+   0:   00 00                   add    BYTE PTR [rax], al
+   2:   08                      .byte 0x8
+b'\x00\x00\t'
+   0:   00 00                   add    BYTE PTR [rax], al
+   2:   09                      .byte 0x9
+b'\x00\x00\n'
+   0:   00 00                   add    BYTE PTR [rax], al
+   2:   0a                      .byte 0xa
+b'\x00\x00\x0b'
+   0:   00 00                   add    BYTE PTR [rax], al
+   2:   0b                      .byte 0xb
+b'\x00\x00\x0c'
+   0:   00 00                   add    BYTE PTR [rax], al
+   2:   0c                      .byte 0xc
+b'\x00\x00\r'
+   0:   00 00                   add    BYTE PTR [rax], al
+   2:   0d                      .byte 0xd
+b'\x00\x00\x0e'
+   0:   00 00                   add    BYTE PTR [rax], al
+   2:   0e                      (bad)
+b'\x00\x00\x0f'
+   0:   00 00                   add    BYTE PTR [rax], al
+   2:   0f                      .byte 0xf
+b'\x00\x01\x10'
+   0:   00 01                   add    BYTE PTR [rcx], al
+   2:   10                      .byte 0x10
+b'\x00\x01\x11'
+   0:   00 01                   add    BYTE PTR [rcx], al
+   2:   11                      .byte 0x11
+b'\x00\x01\x12'
+   0:   00 01                   add    BYTE PTR [rcx], al
+   2:   12                      .byte 0x12
+b'\x00\x01\x13'
+   0:   00 01                   add    BYTE PTR [rcx], al
+   2:   13                      .byte 0x13
+b'\x00\x01\x14'

@@ -1,0 +1,908 @@
+b'\x0c\xc0'
+   0:   0c c0                   or     al, 0xc0
+b'\x0c\xc1'
+   0:   0c c1                   or     al, 0xc1
+b'\x0c\xc2'
+   0:   0c c2                   or     al, 0xc2
+b'\x0c\xc3'
+   0:   0c c3                   or     al, 0xc3
+b'\x0c\xc4'
+   0:   0c c4                   or     al, 0xc4
+b'\x0c\xc5'
+   0:   0c c5                   or     al, 0xc5
+b'\x0c\xc6'
+   0:   0c c6                   or     al, 0xc6
+b'\x0c\xc7'
+   0:   0c c7                   or     al, 0xc7
+b'\x0c\xc8'
+   0:   0c c8                   or     al, 0xc8
+b'\x0c\xc9'
+   0:   0c c9                   or     al, 0xc9
+b'\x0c\xca'
+   0:   0c ca                   or     al, 0xca
+b'\x0c\xcb'
+   0:   0c cb                   or     al, 0xcb
+b'\x0c\xcc'
+   0:   0c cc                   or     al, 0xcc
+b'\x0c\xcd'
+   0:   0c cd                   or     al, 0xcd
+b'\x0c\xce'
+   0:   0c ce                   or     al, 0xce
+b'\x0c\xcf'
+   0:   0c cf                   or     al, 0xcf
+
+
+
+b'\x04@'
+   0:   04 40                   add    al, 0x40
+b'\x04A'
+   0:   04 41                   add    al, 0x41
+b'\x04B'
+   0:   04 42                   add    al, 0x42
+b'\x04C'
+   0:   04 43                   add    al, 0x43
+b'\x04D'
+   0:   04 44                   add    al, 0x44
+b'\x04E'
+   0:   04 45                   add    al, 0x45
+b'\x04F'
+   0:   04 46                   add    al, 0x46
+b'\x04G'
+   0:   04 47                   add    al, 0x47
+b'\x04H'
+   0:   04 48                   add    al, 0x48
+b'\x04I'
+   0:   04 49                   add    al, 0x49
+b'\x04J'
+   0:   04 4a                   add    al, 0x4a
+b'\x04K'
+   0:   04 4b                   add    al, 0x4b
+b'\x04L'
+   0:   04 4c                   add    al, 0x4c
+b'\x04M'
+   0:   04 4d                   add    al, 0x4d
+b'\x04N'
+   0:   04 4e                   add    al, 0x4e
+b'\x04O'
+   0:   04 4f                   add    al, 0x4f   
+
+
+
+
+b'$@'
+   0:   24 40                   and    al, 0x40
+b'$A'
+   0:   24 41                   and    al, 0x41
+b'$B'
+   0:   24 42                   and    al, 0x42
+b'$C'
+   0:   24 43                   and    al, 0x43
+b'$D'
+   0:   24 44                   and    al, 0x44
+b'$E'
+   0:   24 45                   and    al, 0x45
+b'$F'
+   0:   24 46                   and    al, 0x46
+b'$G'
+   0:   24 47                   and    al, 0x47
+b'$H'
+   0:   24 48                   and    al, 0x48
+b'$I'
+   0:   24 49                   and    al, 0x49
+b'$J'
+   0:   24 4a                   and    al, 0x4a
+b'$K'
+   0:   24 4b                   and    al, 0x4b
+b'$L'
+   0:   24 4c                   and    al, 0x4c
+b'$M'
+   0:   24 4d                   and    al, 0x4d
+b'$N'
+   0:   24 4e                   and    al, 0x4e
+b'$O'
+   0:   24 4f                   and    al, 0x4f
+
+
+
+b'4@'
+   0:   34 40                   xor    al, 0x40
+b'4A'
+   0:   34 41                   xor    al, 0x41
+b'4B'
+   0:   34 42                   xor    al, 0x42
+b'4C'
+   0:   34 43                   xor    al, 0x43
+b'4D'
+   0:   34 44                   xor    al, 0x44
+b'4E'
+   0:   34 45                   xor    al, 0x45
+b'4F'
+   0:   34 46                   xor    al, 0x46
+b'4G'
+   0:   34 47                   xor    al, 0x47
+b'4H'
+   0:   34 48                   xor    al, 0x48
+b'4I'
+   0:   34 49                   xor    al, 0x49
+b'4J'
+   0:   34 4a                   xor    al, 0x4a
+b'4K'
+   0:   34 4b                   xor    al, 0x4b
+b'4L'
+   0:   34 4c                   xor    al, 0x4c
+b'4M'
+   0:   34 4d                   xor    al, 0x4d
+b'4N'
+   0:   34 4e                   xor    al, 0x4e
+b'4O'
+   0:   34 4f                   xor    al, 0x4f
+
+
+
+b'I\x90'
+   0:   49 90                   xchg   r8, rax
+b'I\x91'
+   0:   49 91                   xchg   r9, rax
+b'I\x92'
+   0:   49 92                   xchg   r10, rax
+b'I\x93'
+   0:   49 93                   xchg   r11, rax
+b'I\x94'
+   0:   49 94                   xchg   r12, rax
+b'I\x95'
+   0:   49 95                   xchg   r13, rax
+b'I\x96'
+   0:   49 96                   xchg   r14, rax
+b'I\x97'
+   0:   49 97                   xchg   r15, rax
+   
+   
+
+
+b'P\x00'
+   0:   50                      push   rax   
+
+
+b'UP'
+   0:   55                      push   rbp
+   1:   50                      push   rax
+b'UQ'
+   0:   55                      push   rbp
+   1:   51                      push   rcx
+b'UR'
+   0:   55                      push   rbp
+   1:   52                      push   rdx
+b'US'
+   0:   55                      push   rbp
+   1:   53                      push   rbx
+b'UT'
+   0:   55                      push   rbp
+   1:   54                      push   rsp
+b'UU'
+   0:   55                      push   rbp
+   1:   55                      push   rbp
+b'UV'
+   0:   55                      push   rbp
+   1:   56                      push   rsi
+b'UW'
+   0:   55                      push   rbp
+   1:   57                      push   rdi
+b'UX'
+   0:   55                      push   rbp
+   1:   58                      pop    rax
+b'UY'
+   0:   55                      push   rbp
+   1:   59                      pop    rcx
+b'UZ'
+   0:   55                      push   rbp
+   1:   5a                      pop    rdx
+b'U['
+   0:   55                      push   rbp
+   1:   5b                      pop    rbx
+b'U\\'
+   0:   55                      push   rbp
+   1:   5c                      pop    rsp
+b'U]'
+   0:   55                      push   rbp
+   1:   5d                      pop    rbp
+b'U^'
+   0:   55                      push   rbp
+   1:   5e                      pop    rsi
+b'U_'
+   0:   55                      push   rbp
+   1:   5f                      pop    rdi   
+
+
+   b'Y\x90'
+   0:   59                      pop    rcx
+   1:   90                      nop
+b'Y\x91'
+   0:   59                      pop    rcx
+   1:   91                      xchg   ecx, eax
+b'Y\x92'
+   0:   59                      pop    rcx
+   1:   92                      xchg   edx, eax
+b'Y\x93'
+   0:   59                      pop    rcx
+   1:   93                      xchg   ebx, eax
+b'Y\x94'
+   0:   59                      pop    rcx
+   1:   94                      xchg   esp, eax
+b'Y\x95'
+   0:   59                      pop    rcx
+   1:   95                      xchg   ebp, eax
+b'Y\x96'
+   0:   59                      pop    rcx
+   1:   96                      xchg   esi, eax
+b'Y\x97'
+   0:   59                      pop    rcx
+   1:   97                      xchg   edi, eax
+b'Y\x98'
+   0:   59                      pop    rcx
+   1:   98                      cwde
+b'Y\x99'
+   0:   59                      pop    rcx
+   1:   99                      cdq
+
+
+b'p\x00'
+   0:   70 00                   jo     0x2
+b'p\x01'
+   0:   70 01                   jo     0x3
+b'p\x02'
+   0:   70 02                   jo     0x4
+b'p\x03'
+   0:   70 03                   jo     0x5
+b'p\x04'
+   0:   70 04                   jo     0x6
+b'p\x05'
+   0:   70 05                   jo     0x7
+b'p\x06'
+   0:   70 06                   jo     0x8
+b'p\x07'
+   0:   70 07                   jo     0x9
+b'p\x08'
+   0:   70 08                   jo     0xa
+b'p\t'
+   0:   70 09                   jo     0xb
+b'p\n'
+   0:   70 0a                   jo     0xc
+b'p\x0b'
+   0:   70 0b                   jo     0xd
+b'p\x0c'
+   0:   70 0c                   jo     0xe
+b'p\r'
+   0:   70 0d                   jo     0xf
+b'p\x0e'
+   0:   70 0e                   jo     0x10
+b'p\x0f'
+   0:   70 0f                   jo     0x11
+b'q\x10'
+   0:   71 10                   jno    0x12
+b'q\x11'
+   0:   71 11                   jno    0x13
+b'q\x12'
+   0:   71 12                   jno    0x14
+b'q\x13'
+   0:   71 13                   jno    0x15
+b'q\x14'
+   0:   71 14                   jno    0x16
+b'q\x15'
+   0:   71 15                   jno    0x17
+b'q\x16'
+   0:   71 16                   jno    0x18
+b'q\x17'
+   0:   71 17                   jno    0x19
+b'q\x18'
+   0:   71 18                   jno    0x1a
+b'q\x19'
+   0:   71 19                   jno    0x1b
+b'q\x1a'
+   0:   71 1a                   jno    0x1c
+b'q\x1b'
+   0:   71 1b                   jno    0x1d
+b'q\x1c'
+   0:   71 1c                   jno    0x1e
+b'q\x1d'
+   0:   71 1d                   jno    0x1f
+b'q\x1e'
+   0:   71 1e                   jno    0x20
+b'q\x1f'
+   0:   71 1f                   jno    0x21
+b'r '
+   0:   72 20                   jb     0x22
+b'r!'
+   0:   72 21                   jb     0x23
+b'r"'
+   0:   72 22                   jb     0x24
+b'r#'
+   0:   72 23                   jb     0x25
+b'r$'
+   0:   72 24                   jb     0x26
+b'r%'
+   0:   72 25                   jb     0x27
+b'r&'
+   0:   72 26                   jb     0x28
+b"r'"
+   0:   72 27                   jb     0x29
+b'r('
+   0:   72 28                   jb     0x2a
+b'r)'
+   0:   72 29                   jb     0x2b
+b'r*'
+   0:   72 2a                   jb     0x2c
+b'r+'
+   0:   72 2b                   jb     0x2d
+b'r,'
+   0:   72 2c                   jb     0x2e
+b'r-'
+   0:   72 2d                   jb     0x2f
+b'r.'
+   0:   72 2e                   jb     0x30
+b'r/'
+   0:   72 2f                   jb     0x31
+b's0'
+   0:   73 30                   jae    0x32
+b's1'
+   0:   73 31                   jae    0x33
+b's2'
+   0:   73 32                   jae    0x34
+b's3'
+   0:   73 33                   jae    0x35
+b's4'
+   0:   73 34                   jae    0x36
+b's5'
+   0:   73 35                   jae    0x37
+b's6'
+   0:   73 36                   jae    0x38
+b's7'
+   0:   73 37                   jae    0x39
+b's8'
+   0:   73 38                   jae    0x3a
+b's9'
+   0:   73 39                   jae    0x3b
+b's:'
+   0:   73 3a                   jae    0x3c
+b's;'
+   0:   73 3b                   jae    0x3d
+b's<'
+   0:   73 3c                   jae    0x3e
+b's='
+   0:   73 3d                   jae    0x3f
+b's>'
+   0:   73 3e                   jae    0x40
+b's?'
+   0:   73 3f                   jae    0x41
+b't@'
+   0:   74 40                   je     0x42
+b'tA'
+   0:   74 41                   je     0x43
+b'tB'
+   0:   74 42                   je     0x44
+b'tC'
+   0:   74 43                   je     0x45
+b'tD'
+   0:   74 44                   je     0x46
+b'tE'
+   0:   74 45                   je     0x47
+b'tF'
+   0:   74 46                   je     0x48
+b'tG'
+   0:   74 47                   je     0x49
+b'tH'
+   0:   74 48                   je     0x4a
+b'tI'
+   0:   74 49                   je     0x4b
+b'tJ'
+   0:   74 4a                   je     0x4c
+b'tK'
+   0:   74 4b                   je     0x4d
+b'tL'
+   0:   74 4c                   je     0x4e
+b'tM'
+   0:   74 4d                   je     0x4f
+b'tN'
+   0:   74 4e                   je     0x50
+b'tO'
+   0:   74 4f                   je     0x51
+b'uP'
+   0:   75 50                   jne    0x52
+b'uQ'
+   0:   75 51                   jne    0x53
+b'uR'
+   0:   75 52                   jne    0x54
+b'uS'
+   0:   75 53                   jne    0x55
+b'uT'
+   0:   75 54                   jne    0x56
+b'uU'
+   0:   75 55                   jne    0x57
+b'uV'
+   0:   75 56                   jne    0x58
+b'uW'
+   0:   75 57                   jne    0x59
+b'uX'
+   0:   75 58                   jne    0x5a
+b'uY'
+   0:   75 59                   jne    0x5b
+b'uZ'
+   0:   75 5a                   jne    0x5c
+b'u['
+   0:   75 5b                   jne    0x5d
+b'u\\'
+   0:   75 5c                   jne    0x5e
+b'u]'
+   0:   75 5d                   jne    0x5f
+b'u^'
+   0:   75 5e                   jne    0x60
+b'u_'
+   0:   75 5f                   jne    0x61
+b'v`'
+   0:   76 60                   jbe    0x62
+b'va'
+   0:   76 61                   jbe    0x63
+b'vb'
+   0:   76 62                   jbe    0x64
+b'vc'
+   0:   76 63                   jbe    0x65
+b'vd'
+   0:   76 64                   jbe    0x66
+b've'
+   0:   76 65                   jbe    0x67
+b'vf'
+   0:   76 66                   jbe    0x68
+b'vg'
+   0:   76 67                   jbe    0x69
+b'vh'
+   0:   76 68                   jbe    0x6a
+b'vi'
+   0:   76 69                   jbe    0x6b
+b'vj'
+   0:   76 6a                   jbe    0x6c
+b'vk'
+   0:   76 6b                   jbe    0x6d
+b'vl'
+   0:   76 6c                   jbe    0x6e
+b'vm'
+   0:   76 6d                   jbe    0x6f
+b'vn'
+   0:   76 6e                   jbe    0x70
+b'vo'
+   0:   76 6f                   jbe    0x71
+b'wp'
+   0:   77 70                   ja     0x72
+b'wq'
+   0:   77 71                   ja     0x73
+b'wr'
+   0:   77 72                   ja     0x74
+b'ws'
+   0:   77 73                   ja     0x75
+b'wt'
+   0:   77 74                   ja     0x76
+b'wu'
+   0:   77 75                   ja     0x77
+b'wv'
+   0:   77 76                   ja     0x78
+b'ww'
+   0:   77 77                   ja     0x79
+b'wx'
+   0:   77 78                   ja     0x7a
+b'wy'
+   0:   77 79                   ja     0x7b
+b'wz'
+   0:   77 7a                   ja     0x7c
+b'w{'
+   0:   77 7b                   ja     0x7d
+b'w|'
+   0:   77 7c                   ja     0x7e
+b'w}'
+   0:   77 7d                   ja     0x7f
+b'w~'
+   0:   77 7e                   ja     0x80
+b'w\x7f'
+   0:   77 7f                   ja     0x81   
+
+
+b'\x99\x90'
+   0:   99                      cdq
+   1:   90                      nop
+b'\x99\x91'
+   0:   99                      cdq
+   1:   91                      xchg   ecx, eax
+b'\x99\x92'
+   0:   99                      cdq
+   1:   92                      xchg   edx, eax
+b'\x99\x93'
+   0:   99                      cdq
+   1:   93                      xchg   ebx, eax
+b'\x99\x94'
+   0:   99                      cdq
+   1:   94                      xchg   esp, eax
+b'\x99\x95'
+   0:   99                      cdq
+   1:   95                      xchg   ebp, eax
+b'\x99\x96'
+   0:   99                      cdq
+   1:   96                      xchg   esi, eax
+b'\x99\x97'
+   0:   99                      cdq
+   1:   97                      xchg   edi, eax   
+
+b'\xb0\x00'
+   0:   b0 00                   mov    al, 0x0
+b'\xb0\x01'
+   0:   b0 01                   mov    al, 0x1
+b'\xb0\x02'
+   0:   b0 02                   mov    al, 0x2
+b'\xb0\x03'
+   0:   b0 03                   mov    al, 0x3
+b'\xb0\x04'
+   0:   b0 04                   mov    al, 0x4
+b'\xb0\x05'
+   0:   b0 05                   mov    al, 0x5
+b'\xb0\x06'
+   0:   b0 06                   mov    al, 0x6
+b'\xb0\x07'
+   0:   b0 07                   mov    al, 0x7
+b'\xb0\x08'
+   0:   b0 08                   mov    al, 0x8
+b'\xb0\t'
+   0:   b0 09                   mov    al, 0x9
+b'\xb0\n'
+   0:   b0 0a                   mov    al, 0xa
+b'\xb0\x0b'
+   0:   b0 0b                   mov    al, 0xb
+b'\xb0\x0c'
+   0:   b0 0c                   mov    al, 0xc
+b'\xb0\r'
+   0:   b0 0d                   mov    al, 0xd
+b'\xb0\x0e'
+   0:   b0 0e                   mov    al, 0xe
+b'\xb0\x0f'
+   0:   b0 0f                   mov    al, 0xf
+b'\xb1\x10'
+   0:   b1 10                   mov    cl, 0x10
+b'\xb1\x11'
+   0:   b1 11                   mov    cl, 0x11
+b'\xb1\x12'
+   0:   b1 12                   mov    cl, 0x12
+b'\xb1\x13'
+   0:   b1 13                   mov    cl, 0x13
+b'\xb1\x14'
+   0:   b1 14                   mov    cl, 0x14
+b'\xb1\x15'
+   0:   b1 15                   mov    cl, 0x15
+b'\xb1\x16'
+   0:   b1 16                   mov    cl, 0x16
+b'\xb1\x17'
+   0:   b1 17                   mov    cl, 0x17
+b'\xb1\x18'
+   0:   b1 18                   mov    cl, 0x18
+b'\xb1\x19'
+   0:   b1 19                   mov    cl, 0x19
+b'\xb1\x1a'
+   0:   b1 1a                   mov    cl, 0x1a
+b'\xb1\x1b'
+   0:   b1 1b                   mov    cl, 0x1b
+b'\xb1\x1c'
+   0:   b1 1c                   mov    cl, 0x1c
+b'\xb1\x1d'
+   0:   b1 1d                   mov    cl, 0x1d
+b'\xb1\x1e'
+   0:   b1 1e                   mov    cl, 0x1e
+b'\xb1\x1f'
+   0:   b1 1f                   mov    cl, 0x1f
+b'\xb2 '
+   0:   b2 20                   mov    dl, 0x20
+b'\xb2!'
+   0:   b2 21                   mov    dl, 0x21
+b'\xb2"'
+   0:   b2 22                   mov    dl, 0x22
+b'\xb2#'
+   0:   b2 23                   mov    dl, 0x23
+b'\xb2$'
+   0:   b2 24                   mov    dl, 0x24
+b'\xb2%'
+   0:   b2 25                   mov    dl, 0x25
+b'\xb2&'
+   0:   b2 26                   mov    dl, 0x26
+b"\xb2'"
+   0:   b2 27                   mov    dl, 0x27
+b'\xb2('
+   0:   b2 28                   mov    dl, 0x28
+b'\xb2)'
+   0:   b2 29                   mov    dl, 0x29
+b'\xb2*'
+   0:   b2 2a                   mov    dl, 0x2a
+b'\xb2+'
+   0:   b2 2b                   mov    dl, 0x2b
+b'\xb2,'
+   0:   b2 2c                   mov    dl, 0x2c
+b'\xb2-'
+   0:   b2 2d                   mov    dl, 0x2d
+b'\xb2.'
+   0:   b2 2e                   mov    dl, 0x2e
+b'\xb2/'
+   0:   b2 2f                   mov    dl, 0x2f
+b'\xb30'
+   0:   b3 30                   mov    bl, 0x30
+b'\xb31'
+   0:   b3 31                   mov    bl, 0x31
+b'\xb32'
+   0:   b3 32                   mov    bl, 0x32
+b'\xb33'
+   0:   b3 33                   mov    bl, 0x33
+b'\xb34'
+   0:   b3 34                   mov    bl, 0x34
+b'\xb35'
+   0:   b3 35                   mov    bl, 0x35
+b'\xb36'
+   0:   b3 36                   mov    bl, 0x36
+b'\xb37'
+   0:   b3 37                   mov    bl, 0x37
+b'\xb38'
+   0:   b3 38                   mov    bl, 0x38
+b'\xb39'
+   0:   b3 39                   mov    bl, 0x39
+b'\xb3:'
+   0:   b3 3a                   mov    bl, 0x3a
+b'\xb3;'
+   0:   b3 3b                   mov    bl, 0x3b
+b'\xb3<'
+   0:   b3 3c                   mov    bl, 0x3c
+b'\xb3='
+   0:   b3 3d                   mov    bl, 0x3d
+b'\xb3>'
+   0:   b3 3e                   mov    bl, 0x3e
+b'\xb3?'
+   0:   b3 3f                   mov    bl, 0x3f
+b'\xb4@'
+   0:   b4 40                   mov    ah, 0x40
+b'\xb4A'
+   0:   b4 41                   mov    ah, 0x41
+b'\xb4B'
+   0:   b4 42                   mov    ah, 0x42
+b'\xb4C'
+   0:   b4 43                   mov    ah, 0x43
+b'\xb4D'
+   0:   b4 44                   mov    ah, 0x44
+b'\xb4E'
+   0:   b4 45                   mov    ah, 0x45
+b'\xb4F'
+   0:   b4 46                   mov    ah, 0x46
+b'\xb4G'
+   0:   b4 47                   mov    ah, 0x47
+b'\xb4H'
+   0:   b4 48                   mov    ah, 0x48
+b'\xb4I'
+   0:   b4 49                   mov    ah, 0x49
+b'\xb4J'
+   0:   b4 4a                   mov    ah, 0x4a
+b'\xb4K'
+   0:   b4 4b                   mov    ah, 0x4b
+b'\xb4L'
+   0:   b4 4c                   mov    ah, 0x4c
+b'\xb4M'
+   0:   b4 4d                   mov    ah, 0x4d
+b'\xb4N'
+   0:   b4 4e                   mov    ah, 0x4e
+b'\xb4O'
+   0:   b4 4f                   mov    ah, 0x4f
+b'\xb5P'
+   0:   b5 50                   mov    ch, 0x50
+b'\xb5Q'
+   0:   b5 51                   mov    ch, 0x51
+b'\xb5R'
+   0:   b5 52                   mov    ch, 0x52
+b'\xb5S'
+   0:   b5 53                   mov    ch, 0x53
+b'\xb5T'
+   0:   b5 54                   mov    ch, 0x54
+b'\xb5U'
+   0:   b5 55                   mov    ch, 0x55
+b'\xb5V'
+   0:   b5 56                   mov    ch, 0x56
+b'\xb5W'
+   0:   b5 57                   mov    ch, 0x57
+b'\xb5X'
+   0:   b5 58                   mov    ch, 0x58
+b'\xb5Y'
+   0:   b5 59                   mov    ch, 0x59
+b'\xb5Z'
+   0:   b5 5a                   mov    ch, 0x5a
+b'\xb5['
+   0:   b5 5b                   mov    ch, 0x5b
+b'\xb5\\'
+   0:   b5 5c                   mov    ch, 0x5c
+b'\xb5]'
+   0:   b5 5d                   mov    ch, 0x5d
+b'\xb5^'
+   0:   b5 5e                   mov    ch, 0x5e
+b'\xb5_'
+   0:   b5 5f                   mov    ch, 0x5f
+b'\xb6`'
+   0:   b6 60                   mov    dh, 0x60
+b'\xb6a'
+   0:   b6 61                   mov    dh, 0x61
+b'\xb6b'
+   0:   b6 62                   mov    dh, 0x62
+b'\xb6c'
+   0:   b6 63                   mov    dh, 0x63
+b'\xb6d'
+   0:   b6 64                   mov    dh, 0x64
+b'\xb6e'
+   0:   b6 65                   mov    dh, 0x65
+b'\xb6f'
+   0:   b6 66                   mov    dh, 0x66
+b'\xb6g'
+   0:   b6 67                   mov    dh, 0x67
+b'\xb6h'
+   0:   b6 68                   mov    dh, 0x68
+b'\xb6i'
+   0:   b6 69                   mov    dh, 0x69
+b'\xb6j'
+   0:   b6 6a                   mov    dh, 0x6a
+b'\xb6k'
+   0:   b6 6b                   mov    dh, 0x6b
+b'\xb6l'
+   0:   b6 6c                   mov    dh, 0x6c
+b'\xb6m'
+   0:   b6 6d                   mov    dh, 0x6d
+b'\xb6n'
+   0:   b6 6e                   mov    dh, 0x6e
+b'\xb6o'
+   0:   b6 6f                   mov    dh, 0x6f
+b'\xb7p'
+   0:   b7 70                   mov    bh, 0x70
+b'\xb7q'
+   0:   b7 71                   mov    bh, 0x71
+b'\xb7r'
+   0:   b7 72                   mov    bh, 0x72
+b'\xb7s'
+   0:   b7 73                   mov    bh, 0x73
+b'\xb7t'
+   0:   b7 74                   mov    bh, 0x74
+b'\xb7u'
+   0:   b7 75                   mov    bh, 0x75
+b'\xb7v'
+   0:   b7 76                   mov    bh, 0x76
+b'\xb7w'
+   0:   b7 77                   mov    bh, 0x77
+b'\xb7x'
+   0:   b7 78                   mov    bh, 0x78
+b'\xb7y'
+   0:   b7 79                   mov    bh, 0x79
+b'\xb7z'
+   0:   b7 7a                   mov    bh, 0x7a
+b'\xb7{'
+   0:   b7 7b                   mov    bh, 0x7b
+b'\xb7|'
+   0:   b7 7c                   mov    bh, 0x7c
+b'\xb7}'
+   0:   b7 7d                   mov    bh, 0x7d
+b'\xb7~'
+   0:   b7 7e                   mov    bh, 0x7e
+b'\xb7\x7f'
+   0:   b7 7f                   mov    bh, 0x7f   
+
+
+
+b'\xc9\x90'
+   0:   c9                      leave
+   1:   90                      nop
+b'\xc9\x91'
+   0:   c9                      leave
+   1:   91                      xchg   ecx, eax
+b'\xc9\x92'
+   0:   c9                      leave
+   1:   92                      xchg   edx, eax
+b'\xc9\x93'
+   0:   c9                      leave
+   1:   93                      xchg   ebx, eax
+b'\xc9\x94'
+   0:   c9                      leave
+   1:   94                      xchg   esp, eax
+b'\xc9\x95'
+   0:   c9                      leave
+   1:   95                      xchg   ebp, eax
+b'\xc9\x96'
+   0:   c9                      leave
+   1:   96                      xchg   esi, eax
+b'\xc9\x97'
+   0:   c9                      leave
+   1:   97                      xchg   edi, eax
+b'\xc9\x98'
+   0:   c9                      leave
+   1:   98                      cwde
+b'\xc9\x99'
+   0:   c9                      leave
+   1:   99                      cdq
+   
+
+b'%T'
+   0:   25                      .byte 0x25
+   1:   54                      push   rsp
+
+
+b'%\\'
+   0:   25                      .byte 0x25
+   1:   5c                      pop    rsp
+
+
+
+
+b'eP'
+   0:   65 50                   gs push rax
+b'eQ'
+   0:   65 51                   gs push rcx
+b'eR'
+   0:   65 52                   gs push rdx
+b'eS'
+   0:   65 53                   gs push rbx
+b'eT'
+   0:   65 54                   gs push rsp
+b'eU'
+   0:   65 55                   gs push rbp
+b'eV'
+   0:   65 56                   gs push rsi
+b'eW'
+   0:   65 57                   gs push rdi
+b'eX'
+   0:   65 58                   gs pop rax
+b'eY'
+   0:   65 59                   gs pop rcx
+b'eZ'
+   0:   65 5a                   gs pop rdx
+b'e['
+   0:   65 5b                   gs pop rbx
+b'e\\'
+   0:   65 5c                   gs pop rsp
+b'e]'
+   0:   65 5d                   gs pop rbp
+b'e^'
+   0:   65 5e                   gs pop rsi
+b'e_'
+   0:   65 5f                   gs pop 
+   
+
+   0:   d0 06                   rol    BYTE PTR [rsi], 1
+   0:   d2 20                   shl    BYTE PTR [rax], cl
+
+
+
+   b'0\x00'
+   0:   30 00                   xor    BYTE PTR [rax], al
+b'0\x01'
+   0:   30 01                   xor    BYTE PTR [rcx], al
+b'0\x02'
+   0:   30 02                   xor    BYTE PTR [rdx], al
+b'0\x03'
+   0:   30 03                   xor    BYTE PTR [rbx], al
+b'0\x04'
+   0:   30                      .byte 0x30
+   1:   04                      .byte 0x4
+b'0\x05'
+   0:   30                      .byte 0x30
+   1:   05                      .byte 0x5
+b'0\x06'
+   0:   30 06                   xor    BYTE PTR [rsi], al
+b'0\x07'
+   0:   30 07                   xor    BYTE PTR [rdi], al
+b'0\x08'
+   0:   30 08                   xor    BYTE PTR [rax], cl
+b'0\t'
+   0:   30 09                   xor    BYTE PTR [rcx], cl
+b'0\n'
+   0:   30 0a                   xor    BYTE PTR [rdx], cl
+b'0\x0b'
+   0:   30 0b                   xor    BYTE PTR [rbx], cl
+b'0\x0c'
+   0:   30                      .byte 0x30
+   1:   0c                      .byte 0xc
+b'0\r'
+   0:   30                      .byte 0x30
+   1:   0d                      .byte 0xd
+b'0\x0e'
+   0:   30 0e                   xor    BYTE PTR [rsi], cl
+b'0\x0f'
+   0:   30 0f                   xor    BYTE PTR [rdi], cl

